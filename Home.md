@@ -1,0 +1,2 @@
+Welcome to the Classification-of-asteroid wiki!
+Here the data is taken from the kaggle. The objective was to decide whether the asteroid is harmful for the ear or not. The problem belongs to supervised classification problem. In the past the asteroid has collided the earth and damaged it, the best example is the destruction of dinosaur millions of years ago. The intent of the project is to classify the harmful asteroid without or negligible type 2 error. 
